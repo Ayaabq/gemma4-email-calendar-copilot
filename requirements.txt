@@ -1,0 +1,15 @@
+# LLM Orchestration & Routing
+litellm>=1.0.0
+ollama>=0.1.0
+
+# Google APIs (Gmail & Calendar) & Authentication
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.1
+google-auth-oauthlib>=1.1.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Agent Framework (Google ADK)
+# Note: Replace with the exact pip package name if it differs
+adk>=0.1.0
